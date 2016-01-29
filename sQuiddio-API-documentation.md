@@ -1,3 +1,3 @@
-http://squidd.io/api_docs
+http://squidd.io/api_docs for the interactive API console
 
-http://squidd.io/signalk fro the discovery.json file
+http://squidd.io/signalk for the discovery.json file
