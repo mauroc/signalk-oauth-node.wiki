@@ -1,0 +1,1 @@
+I get this message when I launch signalk-oauth-node. Not sure what it means, but it seems to have no impact on the correct functioning of the server. 
