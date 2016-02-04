@@ -7,7 +7,8 @@ you have several options
 
 * automatically: 
   * in Signalk Oauth: set the updInterval option in the oauth-settings.json file to any value greater than 10. This waits for the first GLL sentence and POSTs the position to sQuiddio, then waits another {updInterval} seconds. POSTs also include the latest value of any other signalk parameter (e.g. navigation.courseOverGround) received during the interval. 
-  * using SpotTracker, or the OpenCPN plugin, geosms etc. See more at http://squidd.io/faq#
+
+  * using SpotTracker, or the OpenCPN plugin, geosms etc. See more at http://squidd.io/faq#follow
 
 
 
