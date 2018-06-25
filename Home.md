@@ -1,1 +1,1 @@
-Welcome to the signalk-oauth-node wiki!
+Welcome to the sQuidd.io API!
