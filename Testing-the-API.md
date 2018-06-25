@@ -1,0 +1,1 @@
+https://squidd.io/api_docs
